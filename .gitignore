@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Expo & builds
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Environment secrets (NEVER commit .env!)
+.env
+.env.local
+.env.*
+!.env.example
+
+# Native / OS junk
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+.DS_Store
+Thumbs.db
+npm-debug.*
+yarn-debug.*
+yarn-error.*
