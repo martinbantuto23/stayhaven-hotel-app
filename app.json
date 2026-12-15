@@ -28,6 +28,7 @@
     "plugins": ["expo-router", ["expo-splash-screen", { "image": "./assets/splash-icon.png", "imageWidth": 200, "backgroundColor": "#FAF8F5" }]],
     "experiments": {
       "typedRoutes": true
+      "baseUrl": "/stayhaven-hotel-app"
     }
   }
 }
